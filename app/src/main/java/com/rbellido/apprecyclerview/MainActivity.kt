@@ -14,7 +14,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        val dataset = arrayOf("hola q tal", "com va", "tercer element")
+        val dataset = arrayOf("dispositivo movil\naa:aa:aa:aa:aa:aa", "dispositivo auriculares\naa:aa:aa:aa:aa:aa", "dispositivo portatil\naa:aa:aa:aa:aa:aa")
         val customAdapter = CustomAdapter(dataset)
         val recyclerView : RecyclerView = findViewById(R.id.my_recycler_view)
         recyclerView.layoutManager = LinearLayoutManager(this)
